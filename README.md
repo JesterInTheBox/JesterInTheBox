@@ -1,6 +1,6 @@
 ## Call Me Agnes!
 
-<img width="560" height="520" alt="Untitled54_20261216231601" src="https://github.com/user-attachments/assets/9bc0b7dd-d14c-453d-a73e-c23eb1683175" />
+<img width="460" height="420" alt="Untitled54_20261216231601" src="https://github.com/user-attachments/assets/9bc0b7dd-d14c-453d-a73e-c23eb1683175" />
 
 <img width="2005" height="304" alt="Untitled57_20261216232423" src="https://github.com/user-attachments/assets/eac4c9f9-a979-43ae-a3d7-22f80060b6ba" />
 
