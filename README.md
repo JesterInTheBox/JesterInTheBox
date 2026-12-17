@@ -1,7 +1,9 @@
 ## Call Me Agnes!
 
-<img width="320" height="240" alt="crash-dummy-pwned-by-14" src="https://github.com/user-attachments/assets/810fae88-99e9-43c4-9f90-1a8b9d93e93a" />
-<img width="927" height="94" alt="cooltext519665593032995" src="https://github.com/user-attachments/assets/bd989799-e070-4057-bc0d-b337c1f9d91a" />
+<img width="825" height="753" alt="Untitled54_20261216231601" src="https://github.com/user-attachments/assets/9bc0b7dd-d14c-453d-a73e-c23eb1683175" />
+
+<img width="2005" height="304" alt="Untitled57_20261216232423" src="https://github.com/user-attachments/assets/eac4c9f9-a979-43ae-a3d7-22f80060b6ba" />
+
 
 * I am a MINOR, and I use any and all pronouns *(even neos!)*
 
